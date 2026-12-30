@@ -248,7 +248,7 @@
 
 // v0.0.20 Beta homepage development notice and live chat launcher
 (function(){
-  const chatFallbackUrl = 'https://contact.apes.org.uk/help/3459567754';
+  const chatFallbackUrl = 'https://myaccount.myapes.me.uk/open-a-ticket';
   const modal = document.querySelector('[data-development-modal]');
   const dismissButtons = modal ? Array.from(modal.querySelectorAll('[data-development-dismiss]')) : [];
   const storageKey = 'apesShelterDevelopmentNoticeDismissed';
@@ -332,7 +332,7 @@
     lost:{message:'Recommended route: register a lost pet. Provide species, description, photos, last known location and your contact details.',actions:'<a class="button-gold" href="contact.html#lost-found">Lost and found hub</a><a class="button-secondary" href="https://service.sheltermanager.com/asmservice?account=apes&method=online_form_html&formid=26" target="_blank" rel="noopener noreferrer">Register lost pet</a>'},
     found:{message:'Recommended route: report a found pet. Give location, condition, containment details and photos where safe.',actions:'<a class="button-gold" href="contact.html#lost-found">Lost and found hub</a><a class="button-secondary" href="https://service.sheltermanager.com/asmservice?account=apes&method=online_form_html&formid=25" target="_blank" rel="noopener noreferrer">Report found pet</a>'},
     sponsor:{message:'Recommended route: open the primate sponsorship page or donate directly. Your support helps food, care, treatment, enrichment and emergency rescue capacity.',actions:'<a class="button-gold" href="primate-sponsor.html">Open Primate Sponsor</a><a class="button-secondary" href="donate.html">Donate</a>'},
-    urgent:{message:'Recommended route: seek emergency, local authority animal warden or veterinary support first where there is immediate danger, injury or public safety risk. Then contact APES with details and any reference numbers.',actions:'<a class="button-gold" href="tel:01744374015">Call APES</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'}
+    urgent:{message:'Recommended route: seek emergency, local authority animal warden or veterinary support first where there is immediate danger, injury or public safety risk. Then contact APES with details and any reference numbers.',actions:'<a class="button-gold" href="tel:01744374015">Call APES</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'}
   };
   helper.querySelectorAll('input[name="home-route"]').forEach(input=>{
     input.addEventListener('change',()=>{
@@ -447,11 +447,11 @@
     },
     emergency: {
       message: 'Recommended route: contact the appropriate emergency service, local authority animal warden or veterinary practice first where there is immediate danger, injury or public safety risk. Then contact APES with reference details so the team can assess whether we can assist.',
-      actions: '<a class="surrender-button-gold" href="tel:01744374015">Call APES</a><a class="surrender-button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'
+      actions: '<a class="surrender-button-gold" href="tel:01744374015">Call APES</a><a class="surrender-button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'
     },
     help: {
       message: 'Recommended route: contact APES or use live chat. The team can help you choose the correct route before you submit a form.',
-      actions: '<a class="surrender-button-gold" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a><a class="surrender-button-secondary" href="tel:01744374015">Call APES</a>'
+      actions: '<a class="surrender-button-gold" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a><a class="surrender-button-secondary" href="tel:01744374015">Call APES</a>'
     }
   };
   routeChoices.forEach(function(choice){
@@ -708,12 +708,12 @@
   const result = helper.querySelector('#contact-route-result');
   const actions = helper.querySelector('#contact-route-actions');
   const routes = {
-    adopt:{message:'Recommended route: browse adoptable animals and the adoption process first, then open a ticket if you have a specific question.',actions:'<a class="button-gold" href="adoptions.html">Open adoptions</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'},
+    adopt:{message:'Recommended route: browse adoptable animals and the adoption process first, then open a ticket if you have a specific question.',actions:'<a class="button-gold" href="adoptions.html">Open adoptions</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'},
     surrender:{message:'Recommended route: use the surrender form for owners or keepers. If you are unsure, open a ticket first.',actions:'<a class="button-gold" href="surrender.html">Open surrender route</a><a class="button-secondary" href="https://service.sheltermanager.com/asmservice?account=apes&method=online_form_html&formid=112" target="_blank" rel="noopener noreferrer">Start surrender form</a>'},
-    rescue:{message:'Recommended route: use rescue services for animals that are not yours (stray, escaped, abandoned, unwanted).',actions:'<a class="button-gold" href="rescues.html">Open rescue services</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'},
+    rescue:{message:'Recommended route: use rescue services for animals that are not yours (stray, escaped, abandoned, unwanted).',actions:'<a class="button-gold" href="rescues.html">Open rescue services</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'},
     lost:{message:'Recommended route: register a lost pet so APES can record the case and route help.',actions:'<a class="button-gold" href="contact.html#lost-found">Lost and found hub</a><a class="button-secondary" href="https://service.sheltermanager.com/asmservice?account=apes&method=online_form_html&formid=26" target="_blank" rel="noopener noreferrer">Register lost pet</a>'},
     found:{message:'Recommended route: report a found pet so APES can record the details and advise.',actions:'<a class="button-gold" href="contact.html#lost-found">Lost and found hub</a><a class="button-secondary" href="https://service.sheltermanager.com/asmservice?account=apes&method=online_form_html&formid=25" target="_blank" rel="noopener noreferrer">Report found pet</a>'},
-    general:{message:'Recommended route: open a support ticket for routed enquiries, updates, complaints, welfare questions and web support.',actions:'<a class="button-gold" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a><a class="button-secondary" href="tel:01744374015">Call 01744 374 015</a>'}
+    general:{message:'Recommended route: open a support ticket for routed enquiries, updates, complaints, welfare questions and web support.',actions:'<a class="button-gold" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a><a class="button-secondary" href="tel:01744374015">Call 01744 374 015</a>'}
   };
 
   helper.querySelectorAll('input[name="contact-route"]').forEach(function(input){
@@ -735,9 +735,9 @@
   const result = helper.querySelector('#rescue-route-result');
   const actions = helper.querySelector('#rescue-route-actions');
   const routes = {
-    notmine:{message:'Recommended route: use rescue services for exotic or wildlife cases that are not yours. If the animal is a dog or cat, use the Dog and Cat Rehoming page for official shelters and rescues.',actions:'<a class="button-gold" href="dog-cat-rehoming.html">Dog & Cat Rehoming</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Request rescue support</a>'},
-    wildlife:{message:'Recommended route: if injured or at risk, seek appropriate emergency or wildlife support first. Then contact APES with details so we can advise or signpost.',actions:'<a class="button-gold" href="tel:01744374015">Call APES</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'},
-    public:{message:'Recommended route: open the dedicated corporate and public sector rescue page first, then submit one ticket with reference numbers, risk information and contact details.',actions:'<a class="button-gold" href="corporations-public-sector.html">Open corporate route</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'},
+    notmine:{message:'Recommended route: use rescue services for exotic or wildlife cases that are not yours. If the animal is a dog or cat, use the Dog and Cat Rehoming page for official shelters and rescues.',actions:'<a class="button-gold" href="dog-cat-rehoming.html">Dog & Cat Rehoming</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Request rescue support</a>'},
+    wildlife:{message:'Recommended route: if injured or at risk, seek appropriate emergency or wildlife support first. Then contact APES with details so we can advise or signpost.',actions:'<a class="button-gold" href="tel:01744374015">Call APES</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'},
+    public:{message:'Recommended route: open the dedicated corporate and public sector rescue page first, then submit one ticket with reference numbers, risk information and contact details.',actions:'<a class="button-gold" href="corporations-public-sector.html">Open corporate route</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'},
     mine:{message:'Recommended route: if this is your pet and you cannot safely care for them, use the surrender route instead of rescue services.',actions:'<a class="button-gold" href="surrender.html">Owner surrender</a><a class="button-secondary" href="https://service.sheltermanager.com/asmservice?account=apes&method=online_form_html&formid=112" target="_blank" rel="noopener noreferrer">Start surrender form</a>'}
   };
 
@@ -799,8 +799,8 @@
   const actions = helper.querySelector('#portal-route-actions');
   const routes = {
     signin:{message:'Recommended route: use MyAPES Account and keep your email address consistent with your application.',actions:'<a class="button-gold" href="https://myapes.me.uk" target="_blank" rel="noopener noreferrer">Open MyAPES</a><a class="button-secondary" href="contact.html">Contact page</a>'},
-    help:{message:'Recommended route: open a ticket for routed support and include as much detail as you can.',actions:'<a class="button-gold" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a><a class="button-secondary" href="contact.html">Contact page</a>'},
-    update:{message:'Recommended route: if your query relates to a live case or application, use MyAPES Account where possible, otherwise open a ticket.',actions:'<a class="button-gold" href="https://myapes.me.uk" target="_blank" rel="noopener noreferrer">Open MyAPES</a><a class="button-secondary" href="https://contact.apes.org.uk/help/3459567754" data-popup-link="ticket" data-popup-width="960" data-popup-height="760">Open a ticket</a>'}
+    help:{message:'Recommended route: open a ticket for routed support and include as much detail as you can.',actions:'<a class="button-gold" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a><a class="button-secondary" href="contact.html">Contact page</a>'},
+    update:{message:'Recommended route: if your query relates to a live case or application, use MyAPES Account where possible, otherwise open a ticket.',actions:'<a class="button-gold" href="https://myapes.me.uk" target="_blank" rel="noopener noreferrer">Open MyAPES</a><a class="button-secondary" href="https://myaccount.myapes.me.uk/open-a-ticket" target="_blank" rel="noopener noreferrer">Open a ticket</a>'}
   };
 
   helper.querySelectorAll('input[name="portal-route"]').forEach(function(input){
