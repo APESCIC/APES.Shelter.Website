@@ -17,7 +17,7 @@
       <div>
         <p class="eyebrow">Changelog</p>
         <h1>Website version history.</h1>
-        <p>Current package version: v0.1.5 Stable. This page tracks live release history with clear change types for each update.</p>
+        <p>Current package version: v0.1.6 Stable. This page tracks live release history with clear change types for each update.</p>
         <div class="actions">
           <a class="button-gold" href="#changelog-entries">View entries</a>
           <a class="button-outline" href="#known-issues">Known issues</a>
@@ -40,28 +40,42 @@
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🛠️</span>
       <h2>Maintenance release</h2>
-      <p>The website looks and works as before. This release records the Actions deploy path and the matching version files.</p>
+      <p>Ticket links now open MyAPES Account, and the contact page embeds the ticket form.</p>
     </article>
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🏷️</span>
-      <h2>Safer deploys</h2>
-      <p>A published tag can be deployed through GitHub Actions, then checked against the live version.</p>
+      <h2>Ticket route</h2>
+      <p>Header, footer and page buttons open https://myaccount.myapes.me.uk/open-a-ticket.</p>
     </article>
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🔒</span>
-      <h2>Security checks</h2>
-      <p>Every change is checked by GitHub's dependency review and code scanning before it is released.</p>
+      <h2>Privacy update</h2>
+      <p>The privacy policy explains that ticket submissions go through MyAPES Account.</p>
     </article>
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🔄</span>
       <h2>Stable patch synced</h2>
-      <p>Version files, the footer label and changelog records now show v0.1.5 Stable.</p>
+      <p>Version files, the footer label and changelog records now show v0.1.6 Stable.</p>
     </article>
   </section>
 
   <section class="accordion section" id="changelog-entries" aria-label="Changelog entries">
     <article class="accordion-item open">
-      <button class="accordion-button" type="button" aria-expanded="true"><span>v0.1.5 Stable - Actions Cloudron deploy maintenance release</span><span aria-hidden="true">+</span></button>
+      <button class="accordion-button" type="button" aria-expanded="true"><span>v0.1.6 Stable - MyAPES contact route</span><span aria-hidden="true">+</span></button>
+      <div class="accordion-content">
+        <p><strong>Release date:</strong> 30 December 2026.</p>
+        <p><strong>Release type:</strong> Patch release. Ticket links and the contact page now use MyAPES Account.</p>
+        <ul>
+          <li><strong>Tickets:</strong> Contact-centre ticket links and the live-chat fallback now open <code>https://myaccount.myapes.me.uk/open-a-ticket</code>.</li>
+          <li><strong>Contact page:</strong> The MyAPES ticket form is embedded, with a hosted ticket-page fallback if the form cannot load.</li>
+          <li><strong>Privacy:</strong> The privacy policy names the MyAPES ticket form and Public Account sign-in emails.</li>
+          <li><strong>Update:</strong> Updated the footer version label and changelog records from <code>v0.1.5 Stable</code> to <code>v0.1.6 Stable</code>.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="accordion-item">
+      <button class="accordion-button" type="button" aria-expanded="false"><span>v0.1.5 Stable - Actions Cloudron deploy maintenance release</span><span aria-hidden="true">+</span></button>
       <div class="accordion-content">
         <p><strong>Release date:</strong> 30 December 2026.</p>
         <p><strong>Release type:</strong> Maintenance release. The website looks and works as before.</p>

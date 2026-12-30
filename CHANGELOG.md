@@ -1,5 +1,12 @@
 # APES Shelter and Rescue Website Changelog
 
+## [0.1.6] - 2026-12-30
+
+- Change type: Contact route. Replaced obsolete contact-centre ticket links and the live-chat fallback with `https://myaccount.myapes.me.uk/open-a-ticket` (#50).
+- Change type: Contact route. Embedded the MyAPES Open a ticket form on `contact.html`, with a hosted ticket-page fallback (#51).
+- Change type: Compliance. Privacy policy, 404, integration register and public copy now name the MyAPES ticket route (#52).
+- Change type: Release records. Updated root and public `VERSION` files, the footer version label and the changelog records to v0.1.6.
+
 ## [0.1.5] - 2026-12-30
 
 - Change type: Deploy. Added GitHub Actions Cloudron deploy of published tags (`.github/workflows/deploy-cloudron.yml`) so a release tag can be uploaded and `/VERSION` checked without a local deploy script (#43).
