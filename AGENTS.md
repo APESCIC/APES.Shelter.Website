@@ -77,7 +77,7 @@ Every Cloudron app is production. Read-only status/logs are fine; deploy only af
 | Cloudron app ID | `8d32a986-c650-4d23-b832-c5e4510471a7` |
 | Domain | `https://www.apesshelter.org.uk` |
 | Web root | `/app/data/public` (PHP 8.4 via `/app/data/PHP_VERSION`) |
-| Deploy command | `gh workflow run deploy-cloudron.yml -f tag=vX.Y.Z` (break-glass: `deploy/cloudron/deploy.ps1 -Tag vX.Y.Z`) |
+| Deploy command | `gh workflow run deploy-cloudron.yml -f tag=vX.Y.Z` |
 | Deploys | The release tag (never a branch) |
 | Auto-deploy couplings | None |
 | Health URL | `https://www.apesshelter.org.uk/VERSION` |
@@ -88,12 +88,15 @@ Every Cloudron app is production. Read-only status/logs are fine; deploy only af
 
 - `public/includes/footer.html` carries the version set by `bump`.
 - `APES Shelter and Rescue Website Logo Pack/` holds source brand files; only `public/assets/` is served.
+- Ticket CTAs and the live-chat fallback go to `https://myaccount.myapes.me.uk/open-a-ticket`. `public/contact.html` embeds the MyAPES Open a ticket form and keeps a hosted-page fallback. Chatwoot, phone, email and ShelterManager forms stay in place.
 
 ## Decisions and gotchas
 
 - 2026-11-14: Laravel Herd is the only local set-up (Bambie, #34). Site name stays `apes-shelter-website.test`.
 - Apache escapes `#` in `.htaccess` redirect targets unless the rule has `[NE]` (Herd driver mirrors this).
 - `Invoke-WebRequest` returns `/VERSION` as bytes; decode before comparing (#32).
+- The MyAPES form embed mints a token only for allow-listed https origins. Production rejects `http://localhost:3102` and `http://apes-shelter-website.test`. Check the iframe on `https://apes-shelter-website.test` after `herd secure`, or on the live site. GitHub environment `production` holds `CLOUDRON_FQDN` and `CLOUDRON_TOKEN`; vars are `CLOUDRON_APP_ID`, `APP_URL` and `HEALTH_PATH`. The older `Cloudron` environment still has the same secrets.
+- 2026-12-30: Isolated `apes-shelter-website` to PHP 8.4 to match Cloudron. The site had been serving on Herd's global PHP 8.5.
 
 ## Where to find things
 
@@ -301,7 +304,7 @@ Good examples:
 5. Simple support ticket tool.
 6. Knowledgebase.
 7. Document request portal.
-8. Contact centre forms.
+8. Ticket forms.
 9. Internal reporting tool.
 
 For heavier applications, a dedicated app container or custom Cloudron packaged app may be better.
