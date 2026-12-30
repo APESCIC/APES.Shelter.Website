@@ -1,5 +1,11 @@
 # Public Website Changelog
 
+## [0.1.5] - 2026-12-30
+
+- Maintenance release: the website looks and works as before.
+- The footer version label now reads v0.1.5.
+- Published release tags can now be deployed through GitHub Actions, with a live version check afterwards.
+
 ## [0.1.4] - 2026-11-14
 
 - Maintenance release: the website looks and works as before.

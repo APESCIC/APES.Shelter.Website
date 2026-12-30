@@ -6,9 +6,9 @@ This repository is used to support the development, maintenance, improvement and
 
 ## Current Release Note
 
-Current public release: **v0.1.4 Stable**.
+Current public release: **v0.1.5 Stable**.
 
-This maintenance release leaves the website unchanged for visitors. Local development moves to Laravel Herd, with the same redirects and error pages as the live site, and the deploy script checks the live version correctly and can keep live-only files.
+This maintenance release leaves the website unchanged for visitors. Published tags can now be deployed to Cloudron through GitHub Actions, and the live `/VERSION` check confirms the release that is running.
 
 ## About APES Shelter and Rescue
 

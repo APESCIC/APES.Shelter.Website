@@ -1,5 +1,11 @@
 # APES Shelter and Rescue Website Changelog
 
+## [0.1.5] - 2026-12-30
+
+- Change type: Deploy. Added GitHub Actions Cloudron deploy of published tags (`.github/workflows/deploy-cloudron.yml`) so a release tag can be uploaded and `/VERSION` checked without a local deploy script (#43).
+- Change type: Agent files. `AGENTS.md` names the Actions deploy command, health URL and version field.
+- Change type: Release records. Recorded the version that was missed when v0.1.5 merged: root and public `VERSION` files, the footer version label and the changelog records now show v0.1.5.
+
 ## [0.1.4] - 2026-11-14
 
 - Change type: Maintenance. Laravel Herd is the only local set-up (#34): `scripts/herd-setup.ps1`, `docs/herd/`, `.cursor/rules/herd-local-dev.mdc` and the rewritten live preview gate `scripts/preview.ps1`, with Browsersync live reload on port 3102. The Laragon set-up script, profile and rule are removed.
