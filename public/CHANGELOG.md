@@ -1,5 +1,12 @@
 # Public Website Changelog
 
+## [0.1.6] - 2026-12-30
+
+- Ticket links now open the MyAPES Account ticket page.
+- The contact page includes the MyAPES ticket form, with a link to the hosted ticket page if the form cannot load.
+- The privacy policy explains that ticket submissions go through MyAPES Account.
+- The footer version label now reads v0.1.6.
+
 ## [0.1.5] - 2026-12-30
 
 - Maintenance release: the website looks and works as before.

@@ -6,9 +6,9 @@ This repository is used to support the development, maintenance, improvement and
 
 ## Current Release Note
 
-Current public release: **v0.1.5 Stable**.
+Current public release: **v0.1.6 Stable**.
 
-This maintenance release leaves the website unchanged for visitors. Published tags can now be deployed to Cloudron through GitHub Actions, and the live `/VERSION` check confirms the release that is running.
+This patch release points ticket links and the contact page at MyAPES Account (`https://myaccount.myapes.me.uk/open-a-ticket`). Chatwoot live chat, phone, email and ShelterManager forms stay in place.
 
 ## About APES Shelter and Rescue
 
