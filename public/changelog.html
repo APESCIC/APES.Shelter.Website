@@ -17,7 +17,7 @@
       <div>
         <p class="eyebrow">Changelog</p>
         <h1>Website version history.</h1>
-        <p>Current package version: v0.1.4 Stable. This page tracks live release history with clear change types for each update.</p>
+        <p>Current package version: v0.1.5 Stable. This page tracks live release history with clear change types for each update.</p>
         <div class="actions">
           <a class="button-gold" href="#changelog-entries">View entries</a>
           <a class="button-outline" href="#known-issues">Known issues</a>
@@ -40,12 +40,12 @@
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🛠️</span>
       <h2>Maintenance release</h2>
-      <p>The website looks and works as before. This release changes how it is previewed, checked and deployed.</p>
+      <p>The website looks and works as before. This release records the Actions deploy path and the matching version files.</p>
     </article>
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🏷️</span>
       <h2>Safer deploys</h2>
-      <p>The deploy script now checks the live version correctly and can keep files that exist only on the live server.</p>
+      <p>A published tag can be deployed through GitHub Actions, then checked against the live version.</p>
     </article>
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🔒</span>
@@ -55,13 +55,25 @@
     <article class="card snapshot-card">
       <span class="snapshot-icon" aria-hidden="true">🔄</span>
       <h2>Stable patch synced</h2>
-      <p>Version files, the footer label and changelog records now show v0.1.4 Stable.</p>
+      <p>Version files, the footer label and changelog records now show v0.1.5 Stable.</p>
     </article>
   </section>
 
   <section class="accordion section" id="changelog-entries" aria-label="Changelog entries">
     <article class="accordion-item open">
-      <button class="accordion-button" type="button" aria-expanded="true"><span>v0.1.4 Stable - Local development and deploy maintenance release</span><span aria-hidden="true">+</span></button>
+      <button class="accordion-button" type="button" aria-expanded="true"><span>v0.1.5 Stable - Actions Cloudron deploy maintenance release</span><span aria-hidden="true">+</span></button>
+      <div class="accordion-content">
+        <p><strong>Release date:</strong> 30 December 2026.</p>
+        <p><strong>Release type:</strong> Maintenance release. The website looks and works as before.</p>
+        <ul>
+          <li><strong>Deploys:</strong> A published release tag can be deployed to Cloudron through GitHub Actions, then checked against the live version.</li>
+          <li><strong>Update:</strong> Updated the footer version label and changelog records from <code>v0.1.4 Stable</code> to <code>v0.1.5 Stable</code>.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="accordion-item">
+      <button class="accordion-button" type="button" aria-expanded="false"><span>v0.1.4 Stable - Local development and deploy maintenance release</span><span aria-hidden="true">+</span></button>
       <div class="accordion-content">
         <p><strong>Release date:</strong> 14 November 2026.</p>
         <p><strong>Release type:</strong> Maintenance release. The website looks and works as before.</p>
